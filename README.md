@@ -180,27 +180,9 @@ DB_USERNAME=root
 DB_PASSWORD=your_mysql_password
 ```
 
-### 4. Configure Application Properties
+ever commit actual database credentials or secrets to GitHub.
 
-Update `src/main/resources/application.properties`:
-
-```properties
-spring.application.name=financemitra
-
-spring.datasource.url=jdbc:mysql://localhost:3306/financemitra
-spring.datasource.username=${DB_USERNAME}
-spring.datasource.password=${DB_PASSWORD}
-
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
-spring.jpa.properties.hibernate.format_sql=true
-
-server.port=8080
-```
-
-**Important:** Never commit actual database credentials or secrets to GitHub.
-
-### 5. Build the Project
+### 4. Build the Project
 
 Using Maven:
 
@@ -214,7 +196,7 @@ Alternatively, on Windows:
 mvnw.cmd clean install
 ```
 
-### 6. Run the Application
+### 5. Run the Application
 
 ```bash
 mvn spring-boot:run
@@ -268,29 +250,6 @@ Development follows an iterative approach, with each module being implemented, t
 
 ---
 
-## 🗺️ Development Roadmap
-
-- [x] Initialize Spring Boot project.
-- [x] Configure Maven and Java.
-- [x] Establish base package architecture.
-- [x] Create initial health-check API.
-- [ ] Configure MySQL database connection.
-- [ ] Implement user registration and authentication.
-- [ ] Implement account management.
-- [ ] Develop income and expense tracking.
-- [ ] Implement transaction categorization.
-- [ ] Develop budget management.
-- [ ] Implement bill and EMI reminders.
-- [ ] Build financial dashboard and analytics.
-- [ ] Integrate AI financial assistant.
-- [ ] Implement saving recommendations.
-- [ ] Develop family finance management.
-- [ ] Implement advanced security.
-- [ ] Add automated testing.
-- [ ] Dockerize the application.
-- [ ] Deploy to cloud infrastructure.
-
----
 
 ## 🔐 Security Considerations
 
